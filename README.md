@@ -384,17 +384,6 @@ No claim of deployment, complete test coverage or automatic remediation is made.
 
 This is an **academic monitoring and advisory prototype**, not a system for making real-world credit decisions.
 
-## Project authors
-
-**Team G17** — Department of Computer Science, Engineering & Applications, Indira Gandhi Institute of Technology (IGIT), Sarang.
-
-- Subhasmita Nayak
-- Saswat Subhadarsi Pattnaik
-- Mohammad Aadil Ahmad
-- Md Arif Hussain
-
-Project guide: **Mrs. Sibani Samal**
-
 ## References
 
 - [UCI Default of Credit Card Clients dataset](https://archive.ics.uci.edu/dataset/350/defaultofcreditcardclients)
