@@ -1,0 +1,139 @@
+{
+    "selected_model": "XGBoost",
+    "target_column": "default_payment_next_month",
+    "features": [
+        "limit_bal",
+        "sex",
+        "education",
+        "marriage",
+        "age",
+        "pay_0",
+        "pay_2",
+        "pay_3",
+        "pay_4",
+        "pay_5",
+        "pay_6",
+        "bill_amt1",
+        "bill_amt2",
+        "bill_amt3",
+        "bill_amt4",
+        "bill_amt5",
+        "bill_amt6",
+        "pay_amt1",
+        "pay_amt2",
+        "pay_amt3",
+        "pay_amt4",
+        "pay_amt5",
+        "pay_amt6"
+    ],
+    "engineered_features": [
+        "limit_bal",
+        "sex",
+        "education",
+        "marriage",
+        "age",
+        "pay_0",
+        "pay_2",
+        "pay_3",
+        "pay_4",
+        "pay_5",
+        "pay_6",
+        "bill_amt1",
+        "bill_amt2",
+        "bill_amt3",
+        "bill_amt4",
+        "bill_amt5",
+        "bill_amt6",
+        "pay_amt1",
+        "pay_amt2",
+        "pay_amt3",
+        "pay_amt4",
+        "pay_amt5",
+        "pay_amt6",
+        "delay_count",
+        "max_delay",
+        "mean_delay",
+        "mean_bill",
+        "mean_payment",
+        "utilization",
+        "payment_ratio",
+        "recent_utilization",
+        "bill_change"
+    ],
+    "training_samples": 19200,
+    "validation_samples": 4800,
+    "selection_metric": "roc_auc",
+    "selection_method": "cross_validation",
+    "cv_folds": 5,
+    "threshold": 0.52,
+    "cv_auc": 0.7883696180367007,
+    "models_evaluated": {
+        "Random Forest": {
+            "parameters": {
+                "model__n_estimators": 350,
+                "model__min_samples_split": 10,
+                "model__min_samples_leaf": 15,
+                "model__max_features": 0.5,
+                "model__max_depth": 8,
+                "model__class_weight": "balanced"
+            },
+            "cv_auc": 0.7863022824996824,
+            "threshold": 0.65,
+            "metrics": {
+                "accuracy": 0.81125,
+                "precision": 0.5933014354066986,
+                "recall": 0.4670433145009416,
+                "f1_score": 0.5226554267650158,
+                "auc": 0.7853593520609328,
+                "average_precision": 0.5630700938444344
+            },
+            "default_threshold_metrics": {
+                "accuracy": 0.7664583333333334,
+                "precision": 0.4787003610108303,
+                "recall": 0.6242937853107344,
+                "f1_score": 0.5418880261544748,
+                "auc": 0.7853593520609328,
+                "average_precision": 0.5630700938444344
+            }
+        },
+        "XGBoost": {
+            "parameters": {
+                "model__subsample": 0.8,
+                "model__reg_lambda": 1,
+                "model__reg_alpha": 0,
+                "model__n_estimators": 150,
+                "model__min_child_weight": 3,
+                "model__max_depth": 3,
+                "model__learning_rate": 0.04,
+                "model__gamma": 0.3,
+                "model__colsample_bytree": 0.85
+            },
+            "cv_auc": 0.7883696180367007,
+            "threshold": 0.52,
+            "metrics": {
+                "accuracy": 0.819375,
+                "precision": 0.6822429906542056,
+                "recall": 0.3436911487758945,
+                "f1_score": 0.4571070757670632,
+                "auc": 0.7813797623833806,
+                "average_precision": 0.5549525995872845
+            },
+            "default_threshold_metrics": {
+                "accuracy": 0.8202083333333333,
+                "precision": 0.6792792792792792,
+                "recall": 0.3549905838041431,
+                "f1_score": 0.46629560915275203,
+                "auc": 0.7813797623833806,
+                "average_precision": 0.5549525995872845
+            }
+        }
+    },
+    "selected_model_metrics": {
+        "accuracy": 0.819375,
+        "precision": 0.6822429906542056,
+        "recall": 0.3436911487758945,
+        "f1_score": 0.4571070757670632,
+        "auc": 0.7813797623833806,
+        "average_precision": 0.5549525995872845
+    }
+}
