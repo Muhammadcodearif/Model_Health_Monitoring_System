@@ -1,0 +1,50 @@
+# GenAI-Powered ML Data Drift & Model Monitoring Platform
+# Install from the project root: python -m pip install -r requirements.txt
+# Dependency list based on the documented current project stack.
+# Versions are not locked; freeze a tested environment for reproducibility.
+
+# Data processing and Excel ingestion
+numpy
+pandas
+xlrd
+
+# Machine learning and statistical drift detection
+scipy
+scikit-learn
+xgboost
+joblib
+
+# Data visualization and monitoring reports
+matplotlib
+seaborn
+plotly
+
+# MLOps and experiment tracking
+mlflow
+
+# PostgreSQL and database access
+psycopg2-binary
+SQLAlchemy
+# If your database modules import psycopg (v3), uncomment:
+# psycopg[binary]
+
+# Embeddings and RAG
+sentence-transformers
+chromadb
+
+# Gemini GenAI and structured responses
+google-genai
+pydantic>=2,<3
+python-dotenv
+
+# FastAPI backend and HTTP client
+fastapi
+uvicorn
+requests
+httpx
+
+# Streamlit dashboard
+streamlit
+
+# Testing
+pytest
